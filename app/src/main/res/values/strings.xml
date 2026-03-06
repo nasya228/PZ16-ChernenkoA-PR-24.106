@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Практическая 16</string>
+    <string name="hint_text">Введите ваш текст здесь</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_load">Загрузить</string>
+    <string name="label_text">Ваш сохраненный текст:</string>
+</resources>
